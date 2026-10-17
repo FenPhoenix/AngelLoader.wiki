@@ -2,7 +2,13 @@ Here's how to detect the game type of both zipped FMs and uncompressed FMs in fo
 
 These instructions are for if you want maximum performance. If you don't care about that, then things get a lot simpler: Just search any used .mis file (see below) for `RopeyArrow` (Thief II) and `MAPPARAM` (System Shock 2). If you don't find either, it's Thief TDP/Gold, and you're done. But if you want performance, read on.
 
-(A note about performance: I won't get into how to get maximum performance from 7z files here, because it's extremely complicated and so I'm just going to call it "outside the scope of this guide" and move on.)
+But first, a couple of notes:
+
+First, I won't get into how to get maximum performance from 7z files here, because it's extremely complicated and so I'm just going to call it "outside the scope of this guide" and move on.
+
+Second, the big performance bottleneck with compressed FMs is that a `.mis` file's table of contents is located at the _end_ of the file, and is therefore virtually useless as a shortcut to jump to a particular chunk: if you're at the table of contents, then you've decompressed through nearly the entire file anyway, so you're saving next to no time over a full-file brute-force search. This is why the compressed detection code paths rely heavily on buffered block-by-block brute-force searches: if you find what you're looking for long before you hit the table of contents, you've saved a ton of time.
+
+Now, on with the guide.
 
 ## Dark Engine games (Thief TDP/Gold; Thief II; System Shock 2)
 
