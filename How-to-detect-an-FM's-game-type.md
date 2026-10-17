@@ -87,6 +87,8 @@ From `usedMisFiles`, find the `.mis` file with the smallest filesize. Call it `m
 
 From `gamFiles` (if any), find the `.gam` file with the smallest filesize. Call it `gamFile`.
 
+Okay, that's the prep. Now we can start the detection.
+
 In `misFile`, check for the byte sequence `SKYOBJVAR` at byte location 772. If it exists at that location, the FM is for Thief II. Note that checking for `SKYOBJVAR` at _any other location_ is _**NOT**_ a reliable way to detect game type! This is in fact why DarkLoader misdetects all NewDark FMs as Thief II. The `SKYOBJVAR`-at-772 check is merely a shortcut for performance: only OldDark Thief II FMs have it at this location.
 
 If you have not detected Thief II, then check for the byte sequence `MAPPARAM` at locations 696 (OldDark) and 916 (NewDark). If you have a `.gam` file, you can also check it for `GAMEPARAM` at locations 1194 and 1566. (This may give you better performance if you have a solid FM archive (eg. 7z) and you want to minimize extraction time by extracting a `.gam` file that is earlier in the solid block than the `.mis` file.) If the appropriate byte sequence is found at any of these locations, the FM is for System Shock 2.
