@@ -136,6 +136,7 @@ for i = 0; i < tableOfContentsEntriesCount; i++
 
     // \0 means null byte.
     if chunkName == 'DARKMISS\0\0\0\0'
+    {
         if chunkLength == 13
         {
             // FM is NewDark 1.27 or earlier and does not have a Mission Game Parameter byte.
@@ -160,6 +161,7 @@ for i = 0; i < tableOfContentsEntriesCount; i++
                 break
             }
         }
+    }
 }
 ```
 
