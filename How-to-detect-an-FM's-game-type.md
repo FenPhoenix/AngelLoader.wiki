@@ -2,7 +2,7 @@ Here's how to detect the game type of both zipped FMs and uncompressed FMs in fo
 
 These instructions are for if you want maximum performance. If you don't care about that, then things get a lot simpler: Just search any used .mis file (see below) for `RopeyArrow` (Thief II) and `MAPPARAM` (System Shock 2). If you don't find either, it's Thief TDP/Gold, and you're done. But if you want performance, read on.
 
-But first, a couple of notes:
+But before that, a couple of notes:
 
 First, I won't get into how to get maximum performance from 7z files here, because it's extremely complicated and so I'm just going to call it "outside the scope of this guide" and move on.
 
