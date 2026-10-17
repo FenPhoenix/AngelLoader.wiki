@@ -183,7 +183,7 @@ The useful values for game detection purposes are therefore 0x02 and 0x03. If yo
 
 If `gamFile` exists and is smaller than `misFile` (it usually will be), search it for the byte sequence `RopeyArrow`. If found, the FM is for Thief II. If you have random access, you can search just the `P$SymName` chunk. Otherwise, decompress through the file in buffered blocks (making sure to implement checking for matches on block boundaries) and search each block for the sequence.
 
-If `gamFile` does not exist or `misFile` is smaller, then do the same as above, except the chunk to search in the random-access case is `OBJ_MAP`.
+If `gamFile` does not exist or `misFile` is smaller, then do the same as above for `misFile`, except the chunk to search in the random-access case is `OBJ_MAP`.
 
 At this point, if all checks have failed then the mission is for Thief TDP/Gold.
 
