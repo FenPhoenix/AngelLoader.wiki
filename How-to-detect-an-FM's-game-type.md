@@ -1,4 +1,4 @@
-We're going to support scanning zipped FMs and uncompressed FMs in folders. If you can't stream your archive format to memory, then you can extract the relevant files to a temp folder first and thereafter follow the uncompressed-in-folders path.
+Here's how to detect the game type of both zipped FMs and uncompressed FMs in folders. If you can't stream your archive format to memory, then you can extract the relevant files to a temp folder first and thereafter follow the uncompressed-in-folders path.
 
 These instructions are for if you want maximum performance. If you don't care about that, then things get a lot simpler: Just scan any used .mis file (see below) for `RopeyArrow` (Thief II) and `MAPPARAM` (System Shock 2). If you don't find either, it's Thief TDP/Gold, and you're done. But if you want performance, read on.
 
