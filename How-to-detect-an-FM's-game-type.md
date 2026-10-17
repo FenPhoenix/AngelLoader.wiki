@@ -245,4 +245,4 @@ First, check if your zip or dir contains the path "Content/T3/Maps/" and if that
 
 ## The Dark Mod
 
-No detection is needed - The Dark Mod keeps its FMs inside its game folder, unlike the other games where the FM archive files are usually located somewhere else. So you know an FM is for the Dark Mod simply by virtue of its location on disk.
+No detection is needed - The Dark Mod keeps its FMs inside its game folder, unlike the other games where the FM archive files are usually located somewhere else. So you know an FM is for the Dark Mod simply by virtue of its location on disk. However, if you need to detect a Dark Mod FM out of its usual folder context, you can again easily differentiate it from the other games by file/folder names and structure.
