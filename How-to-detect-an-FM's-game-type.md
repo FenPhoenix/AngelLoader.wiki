@@ -164,7 +164,8 @@ for i = 0; i < tableOfContentsEntriesCount; i++
             }
             else
             {
-                seek_forward_by(24 + 14)
+                // 12 for the second half of the header, 14 to get to the byte
+                seek_forward_by(12 + 14)
                 // (Do byte check here)
                 break
             }
