@@ -1,7 +1,7 @@
 ## Hard-won things I've learned that might help other loader developers
 
 [How to detect an FM's game type](https://github.com/FenPhoenix/AngelLoader/wiki/How-to-detect-an-FM's-game-type)  
-[The Rules for Installed FM Directory Name Mangling](https://github.com/FenPhoenix/AngelLoader/wiki/The-Rules-for-Installed-FM-Directory-Name-Mangling)
+[The rules for installed FM directory name mangling](https://github.com/FenPhoenix/AngelLoader/wiki/The-Rules-for-Installed-FM-Directory-Name-Mangling)
 
 ## Manual
 
