@@ -250,7 +250,7 @@ then we fingerprint the FM as SS2.
 
 ## Thief: Deadly Shadows
 
-First, check if your zip or dir contains the path "Content/T3/Maps/" and if that directory contains one or more files with any of the following extensions: `.ibt`, `.cbt`, `.gmp`, `.ned`, or `.unr`. If so, the FM is for Thief: Deadly Shadows.
+Check if your zip or dir contains the path "Content/T3/Maps/" and if that directory contains one or more files with any of the following extensions: `.ibt`, `.cbt`, `.gmp`, `.ned`, or `.unr`. If so, the FM is for Thief: Deadly Shadows.
 
 ## The Dark Mod
 
